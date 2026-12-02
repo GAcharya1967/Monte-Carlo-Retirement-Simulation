@@ -2017,9 +2017,9 @@ html, body, [class*="css"] { font-family: 'Inter', 'Segoe UI', Helvetica, Arial,
                             unsafe_allow_html=True)
                 context = scenario_context(country, r["start"])
                 if context:
-                    st.markdown(f"<div style='display:inline-block;font-size:.9rem;font-weight:500;color:#334155;"
+                    st.markdown(f"<div style='display:inline-block;font-size:.8rem;font-weight:500;color:#334155;"
                                 f"background:{PALETTE[k]}14;border-left:3px solid {PALETTE[k]};border-radius:6px;"
-                                f"padding:.3rem .75rem;margin:.1rem 0 .6rem'>{context}</div>",
+                                f"padding:.2rem .55rem;margin:.6rem 0 .9rem'>{context}</div>",
                                 unsafe_allow_html=True)
                 st.markdown("✅ **Lasts**" if r["ok"] else f"❌ **Runs out in {ylab(country, r['fail_year'])}**")
                 st.write(f"Years funded: {r['years_funded']} of {r['years']}  ·  "
