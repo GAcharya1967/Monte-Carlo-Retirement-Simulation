@@ -1411,7 +1411,8 @@ def render_sidebar(show_gk: bool) -> None:
 
 
 def main() -> None:
-    st.title("Retirement Monte Carlo Calculator")
+    st.markdown('<style>[data-testid="stHeading"] h1 { font-size: 1.6rem !important; }</style>', unsafe_allow_html=True)
+    st.title("Retirement Monte Carlo Simulation_100,000 Paths")
     st.caption(
         "Success means every scheduled expense is fully funded through the selected horizon. "
         "The chart shows future (nominal) rupees; the headline figures and legacy are in today's rupees. "
